@@ -11,7 +11,7 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 - Nome: Antônio Cardoso Andrade Simões
 - Matricula: 853577
 - Proposta de projeto escolhida: Portal de notícias esportivas
-- Breve descrição sobre seu projeto: 
+- Breve descrição sobre seu projeto: O projeto é um portal de notícias de esportes no geral, contendo uma notícia principal do dia como destaque e outros tópicos embaixo como uma outra notícia, alguma crônica esportiva e algum artigo esportivo, além de uma caixa para o usuário poder logar na sua conta do site.
 
 
 ## Print do(s) wireframe(s) criado
