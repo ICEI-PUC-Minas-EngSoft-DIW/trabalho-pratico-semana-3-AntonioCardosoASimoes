@@ -1,3 +1,99 @@
-body {
-    background-color: aquamarine;
+header{
+    background-color: green;
+    padding: 15px 0 0 15px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: lightgray;
+    font-family: Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: white;
+}
+nav ul li{
+    display: inline-block;
+    line-height: 50px;
+    font-size: 1em;
+    margin: 0 30px;
+}
+.logo{
+    float: left;
+}
+nav{
+    float: right;
+}
+aside{
+    float: right;
+    background-color: rgb(115, 174, 115);
+    width: 300px;
+    height: 250px;
+    box-sizing: border-box;
+    padding: 15px 20px 15px 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+.conta{
+    font-size: 1.1em;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.email, .senha{
+    margin-bottom: 10px;
+}
+button{
+    font-size: 0.4cm;
+}
+.um{
+    float: left;
+    background-image: url(https://fastly.picsum.photos/id/18/2500/1667.jpg?hmac=JR0Z_jRs9rssQHZJ4b7xKF82kOj8-4Ackq75D_9Wmz8);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 940px;
+    height: 250px;
+}
+.um h1{
+    margin-top: 180px;
+    background-color: white;
+    padding-left: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    width: 70%;
+}
+.texto-login, .texto-senha{
+    width: 100%;
+    margin-bottom: 20px;
+}
+.coluna{
+    width: 33.33%;
+    float: left;
+    box-sizing: border-box;
+}
+.meio{
+    padding-left: 2.5px;
+    padding-right: 2.5px;
+}
+.esquerda{
+    padding-right: 5px;
+}
+.direita{
+    padding-left: 5px;
+}
+article div img{
+    width: 100%;
+}
+article h2{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(160, 232, 160);
+    padding: 10px 0;
+    margin-bottom: 0;
+    color: #333;
+}
+footer{
+    background-color: lightgray;
+    text-align: center;
+    padding: 10px 0;
 }
