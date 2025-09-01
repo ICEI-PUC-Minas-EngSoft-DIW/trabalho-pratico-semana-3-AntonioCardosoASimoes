@@ -17,7 +17,7 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 ## Print do(s) wireframe(s) criado
 
 <<  COLOQUE A IMAGEM AQUI >>
-
+![Print Wireframe](<Captura de Tela (6).png>)
 
 
 ## Print da home-page criada
