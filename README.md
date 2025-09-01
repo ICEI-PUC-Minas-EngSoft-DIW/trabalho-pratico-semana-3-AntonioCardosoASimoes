@@ -10,7 +10,7 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 - Nome: Antônio Cardoso Andrade Simões
 - Matricula: 853577
-- Proposta de projeto escolhida: 
+- Proposta de projeto escolhida: Portal de notícias esportivas
 - Breve descrição sobre seu projeto: 
 
 
